@@ -1,317 +1,317 @@
 {
   "version": "0.1.0",
-  "language": "es",
+  "language": "en",
   "rules": [
     {
       "id": "MUS-01",
       "category": "musical",
-      "description": "Preservar timing y acentos musicalmente relevantes",
+      "description": "Preserve musically relevant timing and accents",
       "status": "convention",
       "evidence": [
         "SRC-04",
         "SRC-07"
       ],
-      "limitations": "No cuantizar expresividad sin evidencia.",
+      "limitations": "Do not quantize expressiveness without evidence.",
       "replication_status": "not_applicable"
     },
     {
       "id": "MUS-02",
       "category": "musical",
-      "description": "Seleccionar capas y sonidos antes de optimizar posiciones",
+      "description": "Select layers and sounds before optimizing positions",
       "status": "convention",
       "evidence": [
         "SRC-07",
         "SRC-10"
       ],
-      "limitations": "Iteración conjunta permitida; sin audio no identificar instrumentos.",
+      "limitations": "Joint iteration is allowed; do not identify instruments without audio.",
       "replication_status": "not_applicable"
     },
     {
       "id": "PAT-01",
       "category": "patterns",
-      "description": "Reconocer motivos y transformaciones, no solo eventos aislados",
+      "description": "Recognize motifs and transformations, not just isolated events",
       "status": "historical_empirical",
       "evidence": [
         "E09"
       ],
-      "limitations": "La firma rítmica idéntica no identifica una voz musical.",
+      "limitations": "An identical rhythmic signature does not identify a musical voice.",
       "replication_status": "pending"
     },
     {
       "id": "PAT-02",
       "category": "patterns",
-      "description": "Permitir etiquetas simultáneas de patrones",
+      "description": "Allow simultaneous pattern labels",
       "status": "historical_empirical",
       "evidence": [
         "E10"
       ],
-      "limitations": "Las ventanas solapadas no son independientes.",
+      "limitations": "Overlapping windows are not independent.",
       "replication_status": "pending"
     },
     {
       "id": "POS-01",
       "category": "positioning",
-      "description": "Evaluar acordes según geometría y contexto físico",
+      "description": "Evaluate chords according to geometry and physical context",
       "status": "hypothesis",
       "evidence": [
         "E07",
         "SRC-03"
       ],
-      "limitations": "Preferencias estadísticas no prohíben acordes adyacentes.",
+      "limitations": "Statistical preferences do not prohibit adjacent chords.",
       "replication_status": "not_applicable"
     },
     {
       "id": "POS-02",
       "category": "positioning",
-      "description": "Distinguir distribución de carriles y asignación de manos",
+      "description": "Distinguish lane distribution from hand assignment",
       "status": "proposal",
       "evidence": [
         "E07"
       ],
-      "limitations": "La digitación real depende de técnica.",
+      "limitations": "Actual fingering depends on technique.",
       "replication_status": "not_applicable"
     },
     {
       "id": "SCR-01",
       "category": "scratch",
-      "description": "Modelar scratch como recurso físico independiente",
+      "description": "Model scratch as an independent physical resource",
       "status": "proposal",
       "evidence": [
         "E08",
         "E09"
       ],
-      "limitations": "No prohibir S+1; comprobar técnicas.",
+      "limitations": "Do not prohibit S+1; verify techniques.",
       "replication_status": "not_applicable"
     },
     {
       "id": "LNG-01",
       "category": "long_notes",
-      "description": "Separar ataque, ocupación y liberación",
+      "description": "Separate onset, occupancy and release",
       "status": "proposal",
       "evidence": [
         "E09"
       ],
-      "limitations": "Verificar semántica por tipo y formato.",
+      "limitations": "Verify semantics by note type and format.",
       "replication_status": "not_applicable"
     },
     {
       "id": "RHY-01",
       "category": "rhythm",
-      "description": "Conservar coordenadas métricas y tiempo absoluto",
+      "description": "Preserve metrical coordinates and absolute time",
       "status": "proposal",
       "evidence": [
         "SRC-04",
         "SRC-08"
       ],
-      "limitations": "No asumir tempo inicial por rango BPM.",
+      "limitations": "Do not infer initial tempo from the BPM range.",
       "replication_status": "not_applicable"
     },
     {
       "id": "RHY-02",
       "category": "rhythm",
-      "description": "No interpretar toda posición fuera de semicorchea como irregular",
+      "description": "Do not interpret every position outside the sixteenth-note grid as irregular",
       "status": "convention",
       "evidence": [
         "SRC-04"
       ],
-      "limitations": "Tresillos, swing y zure son posibles.",
+      "limitations": "Triplets, swing and zure are possible.",
       "replication_status": "not_applicable"
     },
     {
       "id": "LAY-01",
       "category": "layering",
-      "description": "Conservar trayectorias coherentes al añadir capas",
+      "description": "Preserve coherent trajectories when adding layers",
       "status": "historical_empirical",
       "evidence": [
         "E09",
         "E10"
       ],
-      "limitations": "No requiere conservar todos los carriles.",
+      "limitations": "Preserving every lane is not required.",
       "replication_status": "pending"
     },
     {
       "id": "LAY-03",
       "category": "layering",
-      "description": "Reconocer ejes periódicos independientemente de capas secundarias",
+      "description": "Recognize periodic axes independently of secondary layers",
       "status": "historical_empirical",
       "evidence": [
         "E10"
       ],
-      "limitations": "No inferir instrumentos.",
+      "limitations": "Do not infer instruments.",
       "replication_status": "pending"
     },
     {
       "id": "LAY-07",
       "category": "layering",
-      "description": "Evitar doble asignación de ataques en una partición",
+      "description": "Avoid assigning onsets twice in a partition",
       "status": "proposal",
       "evidence": [
         "E10"
       ],
-      "limitations": "Detección multilabel sí puede solaparse.",
+      "limitations": "Multilabel detection may overlap.",
       "replication_status": "not_applicable"
     },
     {
       "id": "LAY-08",
       "category": "layering",
-      "description": "Conservar soluciones alternativas de separación",
+      "description": "Retain alternative separation solutions",
       "status": "proposal",
       "evidence": [],
-      "limitations": "Validar con anotaciones.",
+      "limitations": "Validate with annotations.",
       "replication_status": "not_applicable"
     },
     {
       "id": "LAY-15",
       "category": "layering",
-      "description": "Considerar persistencia espacial de ejes entre compases",
+      "description": "Consider spatial persistence of axes across measures",
       "status": "historical_empirical",
       "evidence": [
         "E12"
       ],
-      "limitations": "Permitir desplazamientos o terminación intencionales.",
+      "limitations": "Allow intentional shifts or termination.",
       "replication_status": "pending"
     },
     {
       "id": "LAY-16",
       "category": "layering",
-      "description": "Permitir reaparición de capas tras interrupción",
+      "description": "Allow layers to reappear after interruptions",
       "status": "historical_empirical",
       "evidence": [
         "E12"
       ],
-      "limitations": "Ausencia de detección no implica silencio.",
+      "limitations": "Absence of detection does not imply silence.",
       "replication_status": "pending"
     },
     {
       "id": "MOM-01",
       "category": "momentum",
-      "description": "Considerar estado heredado de acciones anteriores",
+      "description": "Consider the state inherited from previous actions",
       "status": "hypothesis",
       "evidence": [
         "SRC-03"
       ],
-      "limitations": "Requiere calibración física.",
+      "limitations": "Requires physical calibration.",
       "replication_status": "not_applicable"
     },
     {
       "id": "MOM-07",
       "category": "momentum",
-      "description": "Separar memoria estructural y recuperación física",
+      "description": "Separate structural memory from physical recovery",
       "status": "proposal",
       "evidence": [
         "E12"
       ],
-      "limitations": "No usar el mismo horizonte temporal automáticamente.",
+      "limitations": "Do not automatically use the same time horizon.",
       "replication_status": "not_applicable"
     },
     {
       "id": "MOM-08",
       "category": "momentum",
-      "description": "Modelar carga por recurso motriz",
+      "description": "Model load by motor resource",
       "status": "hypothesis",
       "evidence": [],
-      "limitations": "Parámetros sin calibrar.",
+      "limitations": "Parameters are uncalibrated.",
       "replication_status": "not_applicable"
     },
     {
       "id": "FLO-01",
       "category": "flow",
-      "description": "Evaluar entradas y salidas de patrones",
+      "description": "Evaluate pattern entries and exits",
       "status": "hypothesis",
       "evidence": [
         "E09"
       ],
-      "limitations": "Frecuencia de transición no mide comodidad.",
+      "limitations": "Transition frequency does not measure comfort.",
       "replication_status": "not_applicable"
     },
     {
       "id": "FLO-02",
       "category": "flow",
-      "description": "Permitir rupturas deliberadas de continuidad",
+      "description": "Allow deliberate disruptions of continuity",
       "status": "convention",
       "evidence": [
         "SRC-07"
       ],
-      "limitations": "Justificar con intención o dificultad.",
+      "limitations": "Justify through intent or difficulty.",
       "replication_status": "not_applicable"
     },
     {
       "id": "DEN-01",
       "category": "density",
-      "description": "Separar ataques, instantes simultáneos y ocupación",
+      "description": "Separate onsets, simultaneous timestamps and occupancy",
       "status": "proposal",
       "evidence": [
         "E12"
       ],
-      "limitations": "NPS no representa esfuerzo por sí solo.",
+      "limitations": "NPS alone does not represent effort.",
       "replication_status": "not_applicable"
     },
     {
       "id": "DIF-01",
       "category": "difficulty",
-      "description": "Escalar por varias dimensiones, no solo note count",
+      "description": "Scale across multiple dimensions, not just note count",
       "status": "historical_empirical",
       "evidence": [
         "E07",
         "E08",
         "E12"
       ],
-      "limitations": "No se ha calibrado dificultad individual.",
+      "limitations": "Individual difficulty has not been calibrated.",
       "replication_status": "pending"
     },
     {
       "id": "PAC-02",
       "category": "pacing",
-      "description": "Medir intensidad en tiempo absoluto",
+      "description": "Measure intensity in absolute time",
       "status": "proposal",
       "evidence": [
         "E12"
       ],
-      "limitations": "Reconstrucción de tempo variable pendiente.",
+      "limitations": "Variable-tempo reconstruction is pending.",
       "replication_status": "not_applicable"
     },
     {
       "id": "PAC-03",
       "category": "pacing",
-      "description": "Distinguir media, picos y carga sostenida",
+      "description": "Distinguish mean, peaks and sustained load",
       "status": "historical_empirical",
       "evidence": [
         "E12"
       ],
-      "limitations": "Comparar varias ventanas.",
+      "limitations": "Compare multiple window lengths.",
       "replication_status": "pending"
     },
     {
       "id": "PAC-04",
       "category": "pacing",
-      "description": "Considerar localización de clímax",
+      "description": "Consider the location of climaxes",
       "status": "historical_empirical",
       "evidence": [
         "E12"
       ],
-      "limitations": "No imponer final difícil.",
+      "limitations": "Do not impose a difficult ending.",
       "replication_status": "pending"
     },
     {
       "id": "PAC-05",
       "category": "pacing",
-      "description": "Considerar conservación relativa de pacing entre dificultades",
+      "description": "Consider relative pacing preservation across difficulties",
       "status": "historical_empirical",
       "evidence": [
         "E12"
       ],
-      "limitations": "Falta control entre canciones distintas.",
+      "limitations": "A different-song control is missing.",
       "replication_status": "pending"
     },
     {
       "id": "PAC-06",
       "category": "pacing",
-      "description": "Permitir diferentes curvas dentro de un mismo nivel",
+      "description": "Allow different curves within the same level",
       "status": "historical_empirical",
       "evidence": [
         "E12"
       ],
-      "limitations": "Densidad no equivale a dificultad.",
+      "limitations": "Density is not equivalent to difficulty.",
       "replication_status": "pending"
     }
   ]

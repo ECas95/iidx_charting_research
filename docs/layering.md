@@ -1,17 +1,17 @@
-# Layering, ejes y motivos
+# Layering, axes and motifs
 
-Una capa geométrica es una hipótesis sobre un conjunto coherente de ataques. Puede ser una trayectoria, un eje periódico, una alternancia, un motivo rítmico o un grupo residual. No equivale automáticamente a una voz instrumental.
+A geometric layer is a hypothesis about a coherent set of onsets. It may be a trajectory, a periodic axis, an alternation, a rhythmic motif or a residual group. It is not automatically equivalent to an instrumental voice.
 
-## Descomposición
-Detectar candidatos compatibles; asignar notas a capas con cobertura, continuidad, periodicidad y complejidad explícitas. Permitir etiquetas superpuestas para detección, pero no doble asignación del mismo ataque cuando se busca una partición. Comparar soluciones mediante set packing ponderado, programación dinámica o búsqueda; no asumir que una solución es única.
+## Decomposition
+Detect compatible candidates; assign notes to layers using explicit coverage, continuity, periodicity and complexity criteria. Allow overlapping detection labels, but do not assign the same onset twice when seeking a partition. Compare solutions using weighted set packing, dynamic programming or search; do not assume a unique solution.
 
-Los resultados históricos indican que escaleras y trills embebidos en acordes, trayectorias simultáneas y ejes periódicos ocurren más frecuentemente que en referencias aleatorias condicionadas. Véase [resultados](../research/empirical-findings.md).
+Historical results indicate that stairs and trills embedded in chords, simultaneous trajectories and periodic axes occur more frequently than in conditioned randomized references. See [findings](../research/empirical-findings.md).
 
-## Ciclo de vida
-Nacimiento → continuación → transformación → suspensión → reaparición → terminación. La ausencia de un detector positivo no implica silencio real. La conservación de periodo, fase y posición proporciona evidencia parcial de identidad de capa.
+## Life cycle
+Birth → continuation → transformation → suspension → reappearance → termination. A missing positive detection does not imply actual silence. Preservation of period, phase and position provides partial evidence of layer identity.
 
-## Motivos
-Comparar ritmo relativo y tamaño de acordes; clasificar repetición exacta, mirror, desplazamiento, permutación fija y otras modificaciones. Una firma idéntica no demuestra identidad musical. Evaluar relaciones a distintas escalas y contrastar con motivos distantes de la misma canción.
+## Motifs
+Compare relative rhythm and chord size; classify exact repetition, mirror, shift, fixed permutation and other changes. An identical signature does not prove musical identity. Evaluate relationships at different scales and compare against distant motifs from the same song.
 
-## Próximos experimentos
-Optimización global con cobertura y penalización de fragmentación; evaluación sintética con verdad conocida y fragmentos anotados; referencias con múltiples semillas y remuestreo por canción; continuidad a través de interrupciones y cambios de tempo.
+## Next experiments
+Global optimization with coverage and fragmentation penalties; synthetic evaluation with known ground truth and annotated excerpts; reference models with multiple seeds and song-clustered resampling; continuity across interruptions and tempo changes.

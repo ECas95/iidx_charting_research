@@ -1,13 +1,13 @@
-# Digitación dinámica (investigación parcial)
+# Dynamic fingering (partial research)
 
-Las técnicas 1048, transitional 1048, 2:5, 3:4 y wrist scratch constituyen familias de posturas que deben documentarse con diagramas, vídeos de manos y fuentes especializadas. Los nombres no definen una asignación universal en todas las variantes.
+1048, transitional 1048, 2:5, 3:4 and wrist scratch are families of techniques that need to be documented with diagrams, handcam footage and specialized sources. The names do not define a universal finger assignment across all variants.
 
-## Modelo propuesto
-Estado: dedos asignados, postura de cada mano, recursos ocupados por CN, disponibilidad de scratch, último ataque por dedo y tiempo transcurrido. Enumerar asignaciones factibles por evento, permitir cambios de postura y seleccionar trayectorias mediante programación dinámica o beam search.
+## Proposed model
+State: assigned fingers, each hand's posture, resources occupied by CN, scratch availability, last onset per finger and elapsed time. Enumerate feasible assignments at each event, allow posture changes and select trajectories using dynamic programming or beam search.
 
-Coste candidato: repetición rápida por dedo + desplazamiento + cambio de postura + extensión/acorde incómodo + interacción scratch + acumulación de carga. No son costes medidos; calibrar con anotaciones de jugadores y sensibilidad a parámetros. Rechazar asignaciones físicamente incompatibles solo tras justificar el supuesto.
+Candidate cost: rapid finger repetition + displacement + posture changes + awkward reach/chord + scratch interaction + accumulated load. These are not measured costs; calibrate them with player annotations and parameter sensitivity analysis. Reject physically incompatible assignments only after justifying the assumption.
 
-El mínimo coste modelado no es necesariamente la técnica elegida por un jugador. Conservar alternativas de coste cercano, comparar perfiles de juego y reportar incertidumbre.
+The minimum modeled cost is not necessarily the technique a player chooses. Retain near-optimal alternatives, compare playstyle profiles and report uncertainty.
 
-## Validación pendiente
-Identificar técnicas reales y variantes 1P/2P, dimensiones de hardware, digitación de fragmentos controlados, repetición y descansos, ocupación de CN y scratch. Contrastar predicciones con vídeo de manos y valoraciones de jugadores; no extrapolar directamente datos de piano a IIDX.
+## Pending validation
+Identify real techniques and 1P/2P variants, hardware dimensions, fingerings for controlled excerpts, repetition and breaks, CN and scratch occupancy. Compare predictions with handcam footage and player ratings; do not directly extrapolate piano data to IIDX.

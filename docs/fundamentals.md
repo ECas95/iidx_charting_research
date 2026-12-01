@@ -1,25 +1,25 @@
-# Fundamentos de charting
+# Charting fundamentals
 
-## Espacio y eventos
-SP utiliza siete teclas (1–7) y un turntable (S). Para el análisis, S=0 es un identificador, no una octava tecla equidistante. La posición física del scratch cambia entre 1P y 2P; no implica invertir automáticamente todos los datos del chart. DP requiere otro modelo.
+## Space and events
+SP uses seven keys (1–7) and a turntable (S). For analysis, S=0 is an identifier, not an eighth equidistant key. The physical position of the turntable changes between 1P and 2P; this does not imply automatically reversing all chart data. DP requires a different model.
 
-Representar un evento como E=(t,K), donde t es tiempo métrico exacto y K el conjunto de ataques simultáneos. Separar ataques, liberaciones, ocupación de notas largas y cambios de tempo. Guardar el tiempo absoluto en segundos como propiedad derivada de un mapa de tempo, sin sustituir los pulsos originales.
+Represent an event as E=(t,K), where t is the exact metrical time and K is the set of simultaneous note onsets. Separate onsets, releases, long-note occupancy and tempo changes. Store absolute time in seconds as a derived property of a tempo map, without replacing the original pulses.
 
-- Densidad de ataques: número de notas iniciadas / segundo.
-- Densidad de eventos: instantes distintos / segundo.
-- Simultaneidad: distribución de cardinalidad de K.
-- Ocupación: controles sostenidos entre inicio y final.
-- Densidad motriz: esfuerzo estimado; no equivale a NPS.
+- Onset density: number of note onsets / second.
+- Event density: distinct timestamps / second.
+- Simultaneity: distribution of the cardinality of K.
+- Occupancy: controls held between onset and release.
+- Motor density: estimated effort; not equivalent to NPS.
 
-## Tres estructuras
-1. Musical: ritmo, acentos, motivos y posibles fuentes sonoras.
-2. Geométrica: posiciones, acordes, trayectorias y capas.
-3. Motriz: dedos, manos, posturas y transiciones disponibles.
+## Three structures
+1. Musical: rhythm, accents, motifs and possible sound sources.
+2. Geometric: positions, chords, trajectories and layers.
+3. Motor: fingers, hands, postures and available transitions.
 
-No inferir una de forma determinista a partir de otra. Un eje periódico puede ser compatible con un kick, pero no identifica un instrumento por sí solo.
+Do not infer one deterministically from another. A periodic axis may be consistent with a kick drum, but it does not identify an instrument by itself.
 
-## Jerarquía
-Evento → patrón local → motivo → frase → sección → chart completo. Las fronteras métricas son candidatos de segmentación, no límites obligatorios de patrones.
+## Hierarchy
+Event → local pattern → motif → phrase → section → full chart. Metrical boundaries are segmentation candidates, not mandatory pattern boundaries.
 
-## Invariantes
-Tiempos ordenados, carriles válidos, intervalos positivos y semántica de ocupación consistente con el tipo de nota. Las reglas concretas de formato deben verificarse con su documentación. No confundir la representación interna con formatos originales de arcade, BMS o TexTage.
+## Invariants
+Ordered timestamps, valid lanes, positive intervals and occupancy semantics consistent with the note type. Specific format rules must be verified against their documentation. Do not confuse the internal representation with original arcade, BMS or TexTage formats.

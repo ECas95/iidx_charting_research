@@ -1,15 +1,15 @@
-# Musicalidad y antipatrones
+# Musicality and antipatterns
 
-Seleccionar sonidos y acentos antes de optimizar posiciones. Percusión, bajo, melodía, voz y efectos pueden sugerir capas, pero su identificación requiere audio/keysounds o anotaciones; la geometría sola no basta.
+Select sounds and accents before optimizing positions. Percussion, bass, melody, vocals and effects may suggest layers, but identifying them requires audio/keysounds or annotations; geometry alone is insufficient.
 
-## Guía de revisión
-- ¿El timing representa ritmo y acentos, incluidas subdivisiones no binarias?
-- ¿Los motivos conservan identidad cuando se añaden capas?
-- ¿La repetición espacial es intencional o produce monotonía/carga accidental?
-- ¿Los acordes y CN permiten ejecutar las acciones circundantes?
-- ¿El pico de intensidad corresponde a un cambio musical o a una dificultad accidental?
+## Review guide
+- Does timing represent rhythm and accents, including non-binary subdivisions?
+- Do motifs retain their identity when layers are added?
+- Is spatial repetition intentional, or does it introduce monotony/accidental strain?
+- Do chords and CN allow the surrounding actions to be executed?
+- Does the intensity peak correspond to a musical change or accidental difficulty?
 
-## Antipatrones candidatos
-Sobrecarga desproporcionada sin intención; jacks rápidos prolongados sin considerar contexto; acordes añadidos que destruyen una trayectoria; notas durante CN que no consideran ocupación; cambios de postura sin preparación; cuantización que borra swing; dificultad basada exclusivamente en NPS; identificación instrumental a partir de un carril; repetición copiada sin considerar fraseo.
+## Candidate antipatterns
+Unintentional disproportionate overload; prolonged rapid jacks without considering context; added chords that destroy a trajectory; notes during CN that ignore occupancy; posture changes without preparation; quantization that erases swing; difficulty based exclusively on NPS; instrumental identification from a lane; copied repetition without considering phrasing.
 
-No son prohibiciones: cada caso puede tener una justificación musical o un objetivo de dificultad. BMS Charting 101 es una guía práctica y subjetiva, no una norma de KONAMI. Usar BMS con keysounds legítimamente disponibles para contrastar hipótesis; no redistribuir el PDF ni audio sin licencia.
+These are not prohibitions: every case may have a musical justification or difficulty objective. BMS Charting 101 is a practical, subjective guide, not a KONAMI standard. Use BMS with legitimately available keysounds to test hypotheses; do not redistribute the PDF or audio without a license.

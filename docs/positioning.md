@@ -1,14 +1,14 @@
-# Positioning y scratch
+# Positioning and scratch
 
-La distancia entre números de tecla no es una medida completa de dificultad. El teclado alterna alturas/colores y admite varias digitaciones. La mano disponible cambia cuando participa el scratch.
+The distance between key numbers is not a complete measure of difficulty. The keyboard alternates key heights/colors and supports multiple fingerings. The available hand changes when scratch is involved.
 
-## Observaciones históricas
-En el corpus, los acordes de dos teclas del mismo color son más frecuentes que una referencia uniforme; los acordes de teclas adyacentes son menos frecuentes. El sesgo se reduce en niveles altos. La tecla 1 aparece con frecuencia en pulsos métricos y en determinados acordes con scratch. No interpretar esto como una asignación instrumental universal.
+## Historical observations
+In the corpus, two-key same-color chords are more common than under a uniform reference, while adjacent-key chords are less common. The bias decreases at higher levels. Key 1 frequently appears on metrical beats and in certain chords with scratch. Do not interpret this as a universal instrument assignment.
 
-## Diseño
-Evaluar la geometría de un acorde y las notas inmediatamente anteriores y posteriores, no solo el tamaño. Evitar concentrar acciones rápidas en un recurso físico sin intención. La alternancia de manos es una opción, no una obligación. Un modelo fijo 1–3/4–7 es un proxy analítico; la tecla 4 y el resto pueden cambiar de mano según técnica.
+## Design
+Evaluate a chord's geometry and the notes immediately before and after it, not just its size. Avoid unintentionally concentrating rapid actions on a single physical resource. Hand alternation is an option, not a requirement. A fixed 1–3/4–7 model is an analytical proxy; key 4 and other keys can change hands depending on technique.
 
 ## Scratch
-Representar S como recurso independiente; su coste de transición depende de lado, mano, técnica y teclas simultáneas. El sentido de rotación no suele estar codificado para cada scratch normal: no reconstruirlo como hecho observado. Para secuencias rápidas, considerar alternancia de giro como hipótesis de ejecución. En BSS/MSS verificar reglas de inicio, mantenimiento y final.
+Represent S as an independent resource; its transition cost depends on side, hand, technique and simultaneous keys. Rotation direction is generally not encoded for every normal scratch: do not reconstruct it as an observed fact. For rapid sequences, consider alternating spin direction as an execution hypothesis. For BSS/MSS, verify onset, sustain and ending rules.
 
-No prohibir automáticamente S+1: existen técnicas que permiten combinaciones próximas. Analizar además el ataque anterior, posterior y disponibilidad de la mano próxima al turntable.
+Do not automatically prohibit S+1: some techniques allow nearby combinations. Also analyze the preceding and following onsets and the availability of the hand nearest the turntable.

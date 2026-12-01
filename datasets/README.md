@@ -1,10 +1,10 @@
-# Datos
+# Data
 
-El corpus histórico, conservado fuera de Git, es un JSONL de 25.509 registros extraídos de un visor. Los informes previos registran 2.727 rutas de canciones y 16.663 combinaciones ruta+dificultad tras deduplicar vistas 1P/2P: 8.846 SP y 7.817 DP.
+The historical corpus, stored outside Git, is a JSONL containing 25,509 records extracted from a viewer. Previous reports record 2,727 song paths and 16,663 path+difficulty combinations after deduplicating 1P/2P views: 8,846 SP and 7,817 DP.
 
-Campos: url, title, artist, genre, bpm, difficulty, level, notes, lastMeasure, sp, dp, ln, tc, c1, c2, hcn. El análisis inicial se centra en SP. Deduplicar vistas solo tras comprobar igualdad de datos; no identificar versiones distintas únicamente por título.
+Fields: url, title, artist, genre, bpm, difficulty, level, notes, lastMeasure, sp, dp, ln, tc, c1, c2, hcn. Initial analysis focuses on SP. Deduplicate views only after verifying data equality; do not identify different versions solely by title.
 
-El decodificador histórico aceptó 8.653 SP (7.770 con nivel), con 182 errores y 11 discrepancias de conteo. Una auditoría exploratoria de valores null recuperó 23 casos, no incorporados a las estadísticas posteriores. Se requiere validación independiente de posiciones y duraciones.
+The historical decoder accepted 8,653 SP charts (7,770 with a level), with 182 errors and 11 count discrepancies. An exploratory audit of null values recovered 23 cases, which were not incorporated into subsequent statistics. Independent validation of positions and durations is required.
 
-## Política de datos
-No se incluyen archivos originales, charts completos, audio, keysounds, imágenes ni PDFs de terceros sin autorización. Publicar únicamente documentación original, ejemplos sintéticos, estadísticas agregadas y código cuya procedencia/licencia se haya revisado. Mantener datasets locales autorizados en datasets/raw/; anotar hash SHA-256, fecha, esquema, filtros, cobertura y versión del parser. Los datos de origen no son automáticamente abiertos por estar accesibles en web.
+## Data policy
+Original files, full charts, audio, keysounds, third-party images and PDFs are not included without authorization. Publish only original documentation, synthetic examples, aggregate statistics and code whose provenance/license has been reviewed. Keep authorized local datasets in datasets/raw/; record the SHA-256 hash, date, schema, filters, coverage and parser version. Source data is not automatically open merely because it is accessible on the web.

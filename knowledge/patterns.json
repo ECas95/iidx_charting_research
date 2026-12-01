@@ -23,7 +23,7 @@
           5
         ]
       ],
-      "definition": "Paso adyacente constante ±1",
+      "definition": "Constant adjacent step of ±1",
       "multilabel": true
     },
     {
@@ -42,7 +42,7 @@
           7
         ]
       ],
-      "definition": "Paso de dos carriles del mismo color",
+      "definition": "Two-lane step across keys of the same color",
       "multilabel": true
     },
     {
@@ -64,7 +64,7 @@
           2
         ]
       ],
-      "definition": "Cambio de dirección",
+      "definition": "Directional reversal",
       "multilabel": true
     },
     {
@@ -89,7 +89,7 @@
           6
         ]
       ],
-      "definition": "Trayectoria cíclica; definición operativa pendiente",
+      "definition": "Cyclic trajectory; operational definition pending",
       "multilabel": true
     },
     {
@@ -108,7 +108,7 @@
           5
         ]
       ],
-      "definition": "Alternancia estricta A/B",
+      "definition": "Strict A/B alternation",
       "multilabel": true
     },
     {
@@ -139,7 +139,7 @@
           5
         ]
       ],
-      "definition": "Cambio de par",
+      "definition": "Change of key pair",
       "multilabel": true
     },
     {
@@ -158,7 +158,7 @@
           4
         ]
       ],
-      "definition": "Repetición de carril",
+      "definition": "Repeated lane",
       "multilabel": true
     },
     {
@@ -181,7 +181,7 @@
           6
         ]
       ],
-      "definition": "Trayectorias paralelas",
+      "definition": "Parallel trajectories",
       "multilabel": true
     },
     {
@@ -208,7 +208,7 @@
           6
         ]
       ],
-      "definition": "Alternancia de grupos entrelazados",
+      "definition": "Alternation of interleaved groups",
       "multilabel": true
     },
     {
@@ -233,7 +233,7 @@
           7
         ]
       ],
-      "definition": "Carril recurrente más actividad secundaria",
+      "definition": "Recurring lane plus secondary activity",
       "multilabel": true
     },
     {
@@ -258,7 +258,7 @@
           7
         ]
       ],
-      "definition": "Alternancia según asignación manual",
+      "definition": "Alternation under a given hand assignment",
       "multilabel": true
     },
     {
@@ -295,7 +295,7 @@
           3
         ]
       ],
-      "definition": "Flujo rápido con acordes",
+      "definition": "Fast flow containing chords",
       "multilabel": true
     },
     {
@@ -319,7 +319,7 @@
           5
         ]
       ],
-      "definition": "Scratch y teclado",
+      "definition": "Scratch and keyboard",
       "multilabel": true
     }
   ]

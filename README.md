@@ -1,33 +1,33 @@
 # IIDX Charting Research
 
-Investigación independiente de la gramática de diseño de charts de beatmania IIDX, centrada inicialmente en Single Play (7 teclas + scratch). No es documentación oficial de KONAMI.
+Independent research into the chart design grammar of beatmania IIDX, initially focused on Single Play (7 keys + scratch). This is not official KONAMI documentation.
 
-## Documentación
+## Documentation
 
-| Tema | Documento |
+| Topic | Document |
 |---|---|
-| Fundamentos y representación | [Fundamentos](docs/fundamentals.md) |
-| Gramática de diseño | [Charting grammar](docs/charting-grammar.md) |
-| Patrones y transformaciones | [Atlas de patrones](docs/patterns.md) |
-| Posicionamiento y scratch | [Positioning](docs/positioning.md) |
-| Digitación | [Fingering](docs/fingering.md) |
-| Momentum y flow | [Momentum & flow](docs/momentum-flow.md) |
-| Ritmo y tempo | [Rhythmic grammar](docs/rhythm.md) |
-| Capas y motivos | [Layering](docs/layering.md) |
-| Notas sostenidas | [Long notes](docs/long-notes.md) |
-| Dificultad y pacing | [Difficulty & pacing](docs/difficulty-pacing.md) |
-| Musicalidad y antipatrones | [Musical grammar](docs/musical-grammar.md) |
+| Fundamentals and representation | [Fundamentals](docs/fundamentals.md) |
+| Design grammar | [Charting grammar](docs/charting-grammar.md) |
+| Patterns and transformations | [Pattern atlas](docs/patterns.md) |
+| Positioning and scratch | [Positioning](docs/positioning.md) |
+| Fingering | [Fingering](docs/fingering.md) |
+| Momentum and flow | [Momentum & flow](docs/momentum-flow.md) |
+| Rhythm and tempo | [Rhythmic grammar](docs/rhythm.md) |
+| Layers and motifs | [Layering](docs/layering.md) |
+| Sustained notes | [Long notes](docs/long-notes.md) |
+| Difficulty and pacing | [Difficulty & pacing](docs/difficulty-pacing.md) |
+| Musicality and antipatterns | [Musical grammar](docs/musical-grammar.md) |
 
-## Investigación empírica
+## Empirical research
 
-- [Registro de resultados históricos](research/empirical-findings.md): corpus, patrones, pares de dificultad, layering y pacing.
-- [Metodología de validación](research/validation.md): controles, replicación, revisión manual y pruebas con jugadores.
-- [Reglas estructuradas](knowledge/rules.json) y [diccionario de patrones](knowledge/patterns.json).
-- [Datos y procedencia](datasets/README.md).
-- [Fuentes](SOURCES.md), [estado](RESEARCH_STATUS.md), [roadmap](ROADMAP.md) y [changelog](CHANGELOG.md).
+- [Historical findings register](research/empirical-findings.md): corpus, patterns, difficulty pairs, layering and pacing.
+- [Validation methodology](research/validation.md): controls, replication, manual review and playtesting.
+- [Structured rules](knowledge/rules.json) and [pattern dictionary](knowledge/patterns.json).
+- [Data and provenance](datasets/README.md).
+- [Sources](SOURCES.md), [research status](RESEARCH_STATUS.md), [roadmap](ROADMAP.md) and [changelog](CHANGELOG.md).
 
-## Principios
+## Principles
 
-Distinguir geometría, ejecución física y función musical. Una regularidad estadística no es una obligación de diseño. Las reglas son contextuales, con excepciones explícitas. Las cifras históricas se transcriben de informes previos y todavía requieren reproducción independiente; no se presentan como mediciones nuevas ni como fórmulas oficiales.
+Distinguish geometry, physical execution and musical function. A statistical regularity is not a mandatory design rule. Rules are contextual, with explicit exceptions. Historical figures are transcribed from previous reports and still require independent reproduction; they are not presented as new measurements or official formulas.
 
-Este repositorio público no distribuye charts originales, audio, keysounds ni documentos de terceros sin permiso. Los scripts y resultados originales se incorporarán tras revisar su procedencia, contenido y reproducibilidad. Documentación inicial en español; términos técnicos internacionales conservados.
+This public repository does not distribute original charts, audio, keysounds or third-party documents without permission. Original scripts and results will be added after their provenance, content and reproducibility have been reviewed. All documentation and future contributions must be in English; retain established technical terminology and original proper names.

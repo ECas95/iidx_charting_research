@@ -1,19 +1,19 @@
-# Gramática de diseño
+# Charting grammar
 
-El charting combina selección de eventos musicales y asignación de posiciones. La correspondencia sonora literal no garantiza una ejecución coherente. En IIDX, la asignación de teclas y scratch también crea una estructura jugable.
+Charting combines musical event selection and positional assignment. Literal correspondence to sounds does not guarantee coherent physical execution. In IIDX, key and scratch assignments also create a playable structure.
 
-## Proceso conceptual
-1. Reconocer pulso, subdivisión, frases, acentos y contrastes.
-2. Seleccionar elementos musicales según dificultad y función.
-3. Identificar capas sostenidas, periódicas, melódicas y ornamentales.
-4. Diseñar motivos espaciales y transformaciones.
-5. Comprobar restricciones de notas largas, scratch y transiciones.
-6. Evaluar intensidad local, final, descansos y dificultad global.
+## Conceptual process
+1. Recognize pulse, subdivision, phrases, accents and contrasts.
+2. Select musical elements according to difficulty and function.
+3. Identify sustained, periodic, melodic and ornamental layers.
+4. Design spatial motifs and transformations.
+5. Check long-note, scratch and transition constraints.
+6. Evaluate local intensity, the ending, breaks and overall difficulty.
 
-Una asignación fija instrumento→tecla no es requisito universal. Un eje puede cambiar de posición para evitar acumulación o dar variedad; la continuidad local suele ser informativa. La elección de sonidos precede conceptualmente a la posición, pero una revisión puede modificar ambas.
+A fixed instrument-to-key mapping is not a universal requirement. An axis may change position to avoid accumulated strain or provide variety; local continuity is often informative. Sound selection conceptually precedes positioning, but revision may change both.
 
-## Escalado
-Reducir dificultad no equivale a eliminar notas al azar: simplificar subdivisión, cardinalidad, simultaneidad de capas, carga sostenida, restricciones de ocupación y transiciones. Conservar acentos y motivos reconocibles cuando sea posible. En dificultades superiores pueden añadirse ataques temporales, expandirse acordes y redistribuirse notas ya presentes.
+## Difficulty scaling
+Reducing difficulty does not mean deleting notes at random: simplify subdivision, cardinality, simultaneous layers, sustained load, occupancy constraints and transitions. Preserve accents and recognizable motifs where possible. Higher difficulties may add temporal onsets, expand chords and redistribute existing notes.
 
-## Reglas y excepciones
-Las preferencias ergonómicas son blandas y dependen de BPM, contexto, nivel y técnica. Un jack o una ruptura de flow deliberada pueden ser musicalmente adecuados. Véase [registro de reglas](../knowledge/rules.json) y [musicalidad](musical-grammar.md).
+## Rules and exceptions
+Ergonomic preferences are soft constraints and depend on BPM, context, level and technique. A jack or deliberate break in flow may be musically appropriate. See the [rules register](../knowledge/rules.json) and [musical grammar](musical-grammar.md).

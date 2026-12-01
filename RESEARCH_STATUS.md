@@ -1,21 +1,21 @@
-# Estado de investigación — v0.1
+# Research status — v0.1
 
-| Área | Estado | Criterio pendiente |
+| Area | Status | Outstanding criterion |
 |---|---|---|
-| Taxonomía y transformaciones | Documentado | Atlas anotado y evaluación de detectores |
-| Ritmo y posicionamiento | Avanzado | Validar casos no estándar y contexto físico |
-| Corpus y parser | Parcial | Resolver errores y verificar eventos/intervalos |
-| Layering local y ejes | Evidencia histórica | Reproducir y ampliar controles |
-| Separación global y motivos | Parcial | Optimización, ambigüedad y verdad anotada |
-| Continuidad de ejes | Evidencia histórica | Replicación y controles de autocorrelación |
-| CN/HCN/BSS/MSS | Parcial | Reconstrucción y semántica verificadas |
-| BPM variable | Parcial | Tempo inicial, cambios y stops |
-| Pacing por densidad | Evidencia histórica | Replicar y añadir dimensiones motrices |
-| Digitación dinámica | Hipótesis | Técnicas y anotaciones reales |
-| Momentum, flow y fatiga | Hipótesis/parcial | Calibración y pruebas humanas |
-| Dificultad | Parcial | Datos de clear/score y gauges |
-| Musicalidad | Parcial | Audio/keysounds autorizados y anotaciones |
-| Playtesting | Pendiente | Evaluación ciega con jugadores |
-| Informe profundo más reciente | No incorporado | Recuperar informe completo y auditar hallazgos |
+| Taxonomy and transformations | Documented | Annotated atlas and detector evaluation |
+| Rhythm and positioning | Advanced | Validate nonstandard cases and physical context |
+| Corpus and parser | Partial | Resolve errors and verify events/intervals |
+| Local layering and axes | Historical evidence | Reproduce and expand controls |
+| Global separation and motifs | Partial | Optimization, ambiguity and annotated ground truth |
+| Axis continuity | Historical evidence | Replication and autocorrelation controls |
+| CN/HCN/BSS/MSS | Partial | Verified reconstruction and semantics |
+| Variable BPM | Partial | Initial tempo, changes and stops |
+| Density-based pacing | Historical evidence | Replicate and add motor dimensions |
+| Dynamic fingering | Hypothesis | Real techniques and annotations |
+| Momentum, flow and fatigue | Hypothesis/partial | Calibration and human testing |
+| Difficulty | Partial | Clear/score and gauge data |
+| Musicality | Partial | Authorized audio/keysounds and annotations |
+| Playtesting | Pending | Blind evaluation with players |
+| Latest deep research report | Not incorporated | Recover the full report and audit findings |
 
-Estado documental, no certificación de completitud. La versión inicial no incluye los scripts/ZIP históricos ni reejecuta sus experimentos.
+This is a documentation status, not a certification of completeness. The initial version does not include the historical scripts/ZIP packages or rerun their experiments.

@@ -1,13 +1,13 @@
-# Dificultad y pacing
+# Difficulty and pacing
 
-Categoría (B/N/H/A/L) y nivel numérico 1–12 son dimensiones distintas. La dificultad depende de ritmo, simultaneidad, velocidad, scratch, ocupación, digitación, transición, picos y carga sostenida. Los niveles oficiales son etiquetas, no una escala lineal de esfuerzo.
+Category (B/N/H/A/L) and numeric level 1–12 are distinct dimensions. Difficulty depends on rhythm, simultaneity, speed, scratch, occupancy, fingering, transitions, peaks and sustained load. Official levels are labels, not a linear scale of effort.
 
-Notes Radar utiliza dimensiones NOTES, CHORD, PEAK, CHARGE, SCRATCH y SOF-LAN; no asumir acceso a sus fórmulas internas. Proponer métricas propias, versionadas y explícitas.
+Notes Radar uses NOTES, CHORD, PEAK, CHARGE, SCRATCH and SOF-LAN; do not assume access to its internal formulas. Propose independent, versioned and explicit metrics.
 
 ## Pacing
-Medir NPS medio, percentil 95 local, máximo en ventanas de 1/2/4 s, duración de secciones densas y descansos. Normalizar por densidad media para comparar perfiles de canciones diferentes. Incluir, después de validación, simultaneidad, ocupación y esfuerzo motriz.
+Measure mean NPS, local 95th percentile, maximum in 1/2/4 s windows, duration of dense sections and breaks. Normalize by mean density to compare profiles of different songs. After validation, include simultaneity, occupancy and motor effort.
 
-En los estudios históricos, los máximos aparecen con mayor frecuencia en el último quinto del chart a niveles avanzados; también se observa conservación relativa del perfil de densidad entre dificultades de una misma canción. No imponer un clímax final: preservar contrastes musicales y considerar el gauge.
+In the historical studies, maxima occur more frequently in the final fifth of the chart at advanced levels; relative density profiles also tend to be preserved across difficulties of the same song. Do not impose a final climax: preserve musical contrasts and consider the gauge.
 
-## Calibración
-Distinguir clear, score y gauge (NORMAL/HARD/EX-HARD). Comparar tasas de clear y rankings comunitarios con su población, versión, sesgo de selección y opciones RANDOM/MIRROR. CPI puede informar dificultad relativa de clears de nivel 12; no extrapolar automáticamente a todos los niveles. Separar entrenamiento/prueba por canción.
+## Calibration
+Distinguish clear, score and gauge (NORMAL/HARD/EX-HARD). Compare clear rates and community rankings while accounting for their population, version, selection bias and RANDOM/MIRROR options. CPI can inform relative level-12 clear difficulty; do not extrapolate automatically to all levels. Split training and test sets by song.

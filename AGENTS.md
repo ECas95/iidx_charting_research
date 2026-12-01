@@ -1,7 +1,7 @@
-# Instrucciones de mantenimiento
+# Maintenance instructions
 
-Trabajar exclusivamente sobre investigación de charting de beatmania IIDX. Mantener documentación técnica en español con nomenclatura internacional. No introducir referencias a proyectos ajenos.
+Work exclusively on beatmania IIDX charting research. All documentation, code comments, data descriptions, reports, issue and pull request content, and commit messages must be in English. Retain established international technical terminology and original proper names. Do not introduce references to unrelated projects.
 
-No confundir resultados históricos con nuevas ejecuciones. Etiquetar cada afirmación como formato verificado, convención comunitaria, evidencia empírica, hipótesis o propuesta. Registrar fuente, versión, denominador y limitaciones. Actualizar RESEARCH_STATUS.md y CHANGELOG.md al cambiar el estado.
+Do not confuse historical results with new executions. Label each claim as a verified format property, community convention, empirical evidence, hypothesis or proposal. Record its source, version, denominator and limitations. Update RESEARCH_STATUS.md and CHANGELOG.md when the status changes.
 
-No publicar materiales de terceros ni datasets originales sin permiso. Revisar licencias y atribuciones de código antes de incorporarlo. Usar ejemplos sintéticos y estadísticas agregadas. No añadir credenciales ni datos personales. Preferir commits pequeños y verificables.
+Do not publish third-party materials or original datasets without permission. Review code licenses and attribution before incorporating code. Use synthetic examples and aggregate statistics. Do not add credentials or personal data. Prefer small, verifiable commits.
