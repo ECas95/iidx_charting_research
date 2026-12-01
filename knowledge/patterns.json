@@ -1,0 +1,326 @@
+{
+  "version": "0.1.0",
+  "lane_zero": "scratch",
+  "example_type": "synthetic",
+  "time_order": "chronological",
+  "patterns": [
+    {
+      "id": "stair",
+      "events": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "definition": "Paso adyacente constante ±1",
+      "multilabel": true
+    },
+    {
+      "id": "same_color_stair",
+      "events": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          7
+        ]
+      ],
+      "definition": "Paso de dos carriles del mismo color",
+      "multilabel": true
+    },
+    {
+      "id": "turning_stair",
+      "events": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "definition": "Cambio de dirección",
+      "multilabel": true
+    },
+    {
+      "id": "spiral",
+      "events": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "definition": "Trayectoria cíclica; definición operativa pendiente",
+      "multilabel": true
+    },
+    {
+      "id": "trill",
+      "events": [
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "definition": "Alternancia estricta A/B",
+      "multilabel": true
+    },
+    {
+      "id": "moving_trill",
+      "events": [
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "definition": "Cambio de par",
+      "multilabel": true
+    },
+    {
+      "id": "jack",
+      "events": [
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "definition": "Repetición de carril",
+      "multilabel": true
+    },
+    {
+      "id": "double_stair",
+      "events": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "definition": "Trayectorias paralelas",
+      "multilabel": true
+    },
+    {
+      "id": "denim",
+      "events": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "definition": "Alternancia de grupos entrelazados",
+      "multilabel": true
+    },
+    {
+      "id": "axis",
+      "events": [
+        [
+          1,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "definition": "Carril recurrente más actividad secundaria",
+      "multilabel": true
+    },
+    {
+      "id": "alternating_stream",
+      "events": [
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          3
+        ],
+        [
+          7
+        ]
+      ],
+      "definition": "Alternancia según asignación manual",
+      "multilabel": true
+    },
+    {
+      "id": "chordstream",
+      "events": [
+        [
+          1,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          3
+        ]
+      ],
+      "definition": "Flujo rápido con acordes",
+      "multilabel": true
+    },
+    {
+      "id": "scratch_mix",
+      "events": [
+        [
+          0,
+          1
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5
+        ]
+      ],
+      "definition": "Scratch y teclado",
+      "multilabel": true
+    }
+  ]
+}

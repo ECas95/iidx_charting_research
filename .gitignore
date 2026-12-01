@@ -1,0 +1,10 @@
+datasets/raw/
+datasets/local/
+*.jsonl
+*.zip
+*.wav
+*.ogg
+*.mp3
+__pycache__/
+.venv/
+.env
